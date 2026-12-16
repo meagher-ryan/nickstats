@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Stats: fun facts and figures</title>
+<meta name="description" content="Fresh facts, charts and figures about the things nobody else is counting. New stats every visit.">
+<meta property="og:title" content="Nick Stats">
+<meta property="og:description" content="Fresh facts and figures about the things nobody else is counting.">
+<meta name="theme-color" content="#ffe3b3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2343200f'/%3E%3Crect x='6' y='17' width='5' height='9' fill='%23f7bd38'/%3E%3Crect x='13.5' y='11' width='5' height='15' fill='%23ee8a1d'/%3E%3Crect x='21' y='6' width='5' height='20' fill='%23a9c08a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="themes/seventies.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="logo" href="./" aria-label="Nick Stats home">
+    <svg viewBox="0 0 30 28" aria-hidden="true"><rect y="15" width="8" height="13" fill="#ffc42e"/><rect x="11" y="8" width="8" height="20" fill="#ff6a4d"/><rect x="22" width="8" height="28" fill="#2d40e8"/></svg>
+    Nick Stats
+  </a>
+  <nav aria-label="Main">
+    <a href="#charts">Charts</a>
+    <a href="#today">Today</a>
+    <a href="#quick">Quick facts</a>
+  </nav>
+  <button class="btn" id="fresh" type="button">New stats</button>
+</header>
+
+<main>
+  <section id="charts" aria-roledescription="carousel" aria-label="Featured stats">
+    <div class="wrap intro">
+      <h1>Somebody had to count it.</h1>
+      <p id="edition"></p>
+    </div>
+    <div class="track" id="track" tabindex="0" role="group" aria-label="Stat charts, scroll sideways"></div>
+    <div class="wrap controls">
+      <button class="round" id="prev" type="button" aria-label="Previous stat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round" id="next" type="button" aria-label="Next stat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dots" id="dots"></div>
+      <button class="text-btn" id="play" type="button">Pause</button>
+    </div>
+  </section>
+
+  <section id="today" class="today">
+    <div class="wrap">
+      <h2>So far today</h2>
+      <div class="counters" id="counters"></div>
+    </div>
+  </section>
+
+  <section id="quick" class="quick wrap">
+    <h2>Quick facts</h2>
+    <ul id="facts"></ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong id="confession"></strong> Every number, survey and source here is invented fresh each time the page loads. Please don't cite us.</p>
+    <p>&copy; <span id="year"></span> Nick Stats</p>
+  </div>
+</footer>
+<noscript><p class="wrap">Nick Stats needs JavaScript to do its counting.</p></noscript>
+<script src="stats.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

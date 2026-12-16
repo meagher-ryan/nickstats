@@ -1,0 +1,24 @@
+/* Seventies: chunky type, kitchen-appliance colors. Load after styles.css. */
+@import url("https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:wght@400;500;700&display=swap");
+:root { --ink: #43200f; --muted: #7a4a2c; --line: #e3b577; --cobalt: #b93a12; --display: "Caprasimo", "Cooper Black", Georgia, serif; --body: "DM Sans", system-ui, sans-serif; }
+body { background: #ffe3b3; }
+h1, h2, h3, .logo, .counters b, .quick b, .slide text.num { font-weight: 400; letter-spacing: 0; }
+.top { padding-bottom: 36px; background: linear-gradient(#b93a12 0 6px, #ee8a1d 6px 12px, #f7bd38 12px) bottom / 100% 18px no-repeat; }
+.btn { border-radius: 999px; background: #b93a12; }
+.btn:hover { background: #43200f; }
+.slide { border-radius: 64px 20px 64px 20px; --fg: #43200f !important; }
+.slide:nth-child(5n+1) { --bg: #f39a3d !important; }
+.slide:nth-child(5n+2) { --bg: #4f5a1c !important; --fg: #ffe9c2 !important; }
+.slide:nth-child(5n+3) { --bg: #f7bd38 !important; }
+.slide:nth-child(5n+4) { --bg: #8c3413 !important; --fg: #ffe9c2 !important; }
+.slide:nth-child(5n+5) { --bg: #a9c08a !important; }
+.dots i { background: #cf9a5c; }
+.round:hover { color: #ffe3b3; }
+.today { background: #4f5a1c; color: #ffe9c2; }
+.counters b { color: #f7bd38; }
+.quick b { color: #b93a12; }
+footer { background: #43200f; color: #ffe9c2; }
+.logo rect:nth-child(1) { fill: #f39a3d; }
+.logo rect:nth-child(2) { fill: #b93a12; }
+.logo rect:nth-child(3) { fill: #4f5a1c; }
+@media (max-width: 820px) { .slide { border-radius: 44px 16px 44px 16px; } }
