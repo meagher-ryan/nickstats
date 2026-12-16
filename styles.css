@@ -87,6 +87,6 @@ footer p:first-child { max-width: 64ch; }
   .dots button { padding-inline: 3px; }
   .dots [aria-current] i { width: 18px; }
   .counters, .quick ul { grid-template-columns: 1fr; }
-  .quick li { grid-template-columns: 6.6rem 1fr; gap: 16px; }
-  .quick b { font-size: 1.7rem; }
+  .quick li { grid-template-columns: 7rem 1fr; gap: 16px; }
+  .quick b { font-size: 1.5rem; }
 }
