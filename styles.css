@@ -61,6 +61,10 @@ h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); }
 .quick li { display: grid; grid-template-columns: 8.2rem 1fr; gap: 20px; align-items: center; padding-block: 22px; border-top: 2px solid var(--line); }
 .quick b { font: 800 2.1rem/1 var(--display); letter-spacing: -.02em; white-space: nowrap; }
 
+.endorse { margin: 0; padding-block: 64px; background: var(--line); }
+.endorse blockquote { margin: 0; max-width: 24ch; font: 800 clamp(1.8rem, 4.4vw, 3.2rem)/1.12 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+.endorse figcaption { margin-top: 20px; font-size: 1.1rem; }
+
 footer { background: var(--ink); color: #fff; padding-block: 36px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 48px; justify-content: space-between; }
 footer p:first-child { max-width: 64ch; }

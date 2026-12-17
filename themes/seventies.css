@@ -22,3 +22,5 @@ footer { background: #43200f; color: #ffe9c2; }
 .logo rect:nth-child(2) { fill: #b93a12; }
 .logo rect:nth-child(3) { fill: #4f5a1c; }
 @media (max-width: 820px) { .slide { border-radius: 44px 16px 44px 16px; } }
+.endorse { background: #f39a3d; }
+.endorse blockquote { font-weight: 400; letter-spacing: 0; }
